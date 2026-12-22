@@ -1,0 +1,365 @@
+{
+  "n_rows_raw": 13611,
+  "n_features": 16,
+  "n_classes": 7,
+  "missing": 0,
+  "duplicates": 68,
+  "non_positive": 0,
+  "n_rows": 13543,
+  "class_counts": {
+    "DERMASON": 3546,
+    "SIRA": 2636,
+    "SEKER": 2027,
+    "HOROZ": 1860,
+    "CALI": 1630,
+    "BARBUNYA": 1322,
+    "BOMBAY": 522
+  },
+  "n_train": 10834,
+  "n_test": 2709,
+  "high_corr_pairs": [
+    [
+      "Area",
+      "ConvexArea",
+      0.9999
+    ],
+    [
+      "Compactness",
+      "ShapeFactor3",
+      0.9987
+    ],
+    [
+      "Perimeter",
+      "EquivDiameter",
+      0.9916
+    ],
+    [
+      "AspectRation",
+      "Compactness",
+      -0.9876
+    ],
+    [
+      "ConvexArea",
+      "EquivDiameter",
+      0.9854
+    ],
+    [
+      "Area",
+      "EquivDiameter",
+      0.9851
+    ],
+    [
+      "Eccentricity",
+      "ShapeFactor3",
+      -0.981
+    ],
+    [
+      "AspectRation",
+      "ShapeFactor3",
+      -0.9785
+    ],
+    [
+      "Perimeter",
+      "MajorAxisLength",
+      0.9777
+    ],
+    [
+      "Eccentricity",
+      "Compactness",
+      -0.9702
+    ],
+    [
+      "Perimeter",
+      "ConvexArea",
+      0.9681
+    ],
+    [
+      "Area",
+      "Perimeter",
+      0.9671
+    ],
+    [
+      "MajorAxisLength",
+      "EquivDiameter",
+      0.9622
+    ],
+    [
+      "Area",
+      "MinorAxisLength",
+      0.9524
+    ],
+    [
+      "MinorAxisLength",
+      "ConvexArea",
+      0.9522
+    ]
+  ],
+  "anova": {
+    "feature": "Compactness",
+    "F": 7997.146797979041,
+    "p": 0.0,
+    "df1": 6,
+    "df2": 10827,
+    "welch_F": 8408.219184694084,
+    "welch_df2": 3153.118274290996,
+    "welch_p": 0.0,
+    "kruskal_H": 8128.685803056345,
+    "kruskal_p": 0.0,
+    "levene_W": 47.460981391932634,
+    "levene_p": 8.969240341230528e-58,
+    "eta2": 0.8158982835035384
+  },
+  "dropped": [
+    "Perimeter",
+    "MajorAxisLength",
+    "MinorAxisLength",
+    "ConvexArea",
+    "EquivDiameter",
+    "Compactness",
+    "ShapeFactor3"
+  ],
+  "kept": [
+    "Area",
+    "AspectRation",
+    "Eccentricity",
+    "Extent",
+    "Solidity",
+    "roundness",
+    "ShapeFactor1",
+    "ShapeFactor2",
+    "ShapeFactor4"
+  ],
+  "k95": 4,
+  "explained_variance": [
+    0.5554137053555016,
+    0.2635492774881543,
+    0.08013320335808004,
+    0.051333152585758324,
+    0.027166098711550082,
+    0.01143307465735127,
+    0.007023039792552035,
+    0.0032500699209492535,
+    0.0005153664322525085,
+    8.898558991285189e-05,
+    6.646907374520735e-05,
+    1.7428799899762143e-05,
+    9.276811406067486e-06,
+    6.030832345771402e-07,
+    1.359798272040373e-07,
+    1.1235982506030301e-07
+  ],
+  "cumulative_variance": [
+    0.5554137053555016,
+    0.818962982843656,
+    0.899096186201736,
+    0.9504293387874944,
+    0.9775954374990444,
+    0.9890285121563956,
+    0.9960515519489477,
+    0.9993016218698969,
+    0.9998169883021494,
+    0.9999059738920623,
+    0.9999724429658075,
+    0.9999898717657072,
+    0.9999991485771133,
+    0.9999997516603478,
+    0.999999887640175,
+    1.0
+  ],
+  "singular_values": [
+    310.28637311545623,
+    213.73976222712182,
+    117.85843203989705,
+    94.33076911499073,
+    68.62273832378696,
+    44.51802885802451,
+    34.89128558537418,
+    23.7356297657557,
+    9.45175533075086,
+    3.9274824121634633,
+    3.3944093918220593,
+    1.7381535863729793,
+    1.268100783209473,
+    0.32332779066876444,
+    0.15352943419364223,
+    0.1395596700834895
+  ],
+  "condition_number": 2223.3240658266964,
+  "err_k95": 0.04957066121250587,
+  "results": [
+    {
+      "model": "Baseline (majority)",
+      "features": "All 16",
+      "cv_f1_macro": 0.05929130153109056,
+      "cv_f1_std": 4.639065973778045e-05,
+      "train_accuracy": 0.2618608085656267,
+      "test_accuracy": 0.2617201919527501,
+      "precision_macro": 0.03738859885039287,
+      "recall_macro": 0.14285714285714285,
+      "f1_macro": 0.05926607038368303,
+      "precision_weighted": 0.06849745887578435,
+      "recall_weighted": 0.2617201919527501,
+      "f1_weighted": 0.10857789121971903
+    },
+    {
+      "model": "Logistic regression",
+      "features": "All 16",
+      "cv_f1_macro": 0.936470344423648,
+      "cv_f1_std": 0.0037098258320064957,
+      "train_accuracy": 0.9259737862285398,
+      "test_accuracy": 0.9191583610188261,
+      "precision_macro": 0.9307249956317589,
+      "recall_macro": 0.9300490838251013,
+      "f1_macro": 0.9302365421734592,
+      "precision_weighted": 0.9197258462143663,
+      "recall_weighted": 0.9191583610188261,
+      "f1_weighted": 0.9192902192227252
+    },
+    {
+      "model": "Logistic regression",
+      "features": "Filtered (9)",
+      "cv_f1_macro": 0.9362662634713864,
+      "cv_f1_std": 0.004102741549942912,
+      "train_accuracy": 0.9259737862285398,
+      "test_accuracy": 0.9191583610188261,
+      "precision_macro": 0.9310993954396977,
+      "recall_macro": 0.9302746013133815,
+      "f1_macro": 0.9305145748426809,
+      "precision_weighted": 0.9198569063674338,
+      "recall_weighted": 0.9191583610188261,
+      "f1_weighted": 0.9193250002761897
+    },
+    {
+      "model": "Logistic regression",
+      "features": "PCA (4)",
+      "cv_f1_macro": 0.8905092574532727,
+      "cv_f1_std": 0.003738947784042611,
+      "train_accuracy": 0.8907144175743031,
+      "test_accuracy": 0.8855666297526763,
+      "precision_macro": 0.8903857458035144,
+      "recall_macro": 0.886658340990394,
+      "f1_macro": 0.8878767979351705,
+      "precision_weighted": 0.8861537413790995,
+      "recall_weighted": 0.8855666297526763,
+      "f1_weighted": 0.8853339590450395
+    },
+    {
+      "model": "SVM (RBF)",
+      "features": "All 16",
+      "cv_f1_macro": 0.9416426014183166,
+      "cv_f1_std": 0.005527418435477071,
+      "train_accuracy": 0.9341886653129038,
+      "test_accuracy": 0.9210040605389442,
+      "precision_macro": 0.9342290295904424,
+      "recall_macro": 0.9317027621110411,
+      "f1_macro": 0.9328069208207748,
+      "precision_weighted": 0.9214106079511519,
+      "recall_weighted": 0.9210040605389442,
+      "f1_weighted": 0.9210779160652252
+    },
+    {
+      "model": "SVM (RBF)",
+      "features": "Filtered (9)",
+      "cv_f1_macro": 0.9430512390618404,
+      "cv_f1_std": 0.005724140849231536,
+      "train_accuracy": 0.9348347793981909,
+      "test_accuracy": 0.923218899963086,
+      "precision_macro": 0.9358677105212818,
+      "recall_macro": 0.9334515378109219,
+      "f1_macro": 0.9345047233915736,
+      "precision_weighted": 0.9238169555145371,
+      "recall_weighted": 0.923218899963086,
+      "f1_weighted": 0.9233771930553425
+    },
+    {
+      "model": "SVM (RBF)",
+      "features": "PCA (4)",
+      "cv_f1_macro": 0.8954658770534605,
+      "cv_f1_std": 0.006026803485272168,
+      "train_accuracy": 0.8964371423297028,
+      "test_accuracy": 0.8962716869693614,
+      "precision_macro": 0.9028915057224002,
+      "recall_macro": 0.8946262403975499,
+      "f1_macro": 0.896990765443812,
+      "precision_weighted": 0.8976174182175509,
+      "recall_weighted": 0.8962716869693614,
+      "f1_weighted": 0.8956243335778803
+    }
+  ],
+  "best": {
+    "model": "SVM (RBF)",
+    "features": "Filtered (9)"
+  },
+  "per_class": {
+    "DERMASON": {
+      "precision": 0.9245014245014245,
+      "recall": 0.9153737658674189,
+      "f1-score": 0.9199149539333806,
+      "support": 709.0
+    },
+    "SIRA": {
+      "precision": 0.860036832412523,
+      "recall": 0.8861480075901328,
+      "f1-score": 0.8728971962616823,
+      "support": 527.0
+    },
+    "SEKER": {
+      "precision": 0.9365853658536586,
+      "recall": 0.9458128078817734,
+      "f1-score": 0.9411764705882353,
+      "support": 406.0
+    },
+    "HOROZ": {
+      "precision": 0.9668508287292817,
+      "recall": 0.9408602150537635,
+      "f1-score": 0.9536784741144414,
+      "support": 372.0
+    },
+    "CALI": {
+      "precision": 0.9223880597014925,
+      "recall": 0.9478527607361963,
+      "f1-score": 0.9349470499243571,
+      "support": 326.0
+    },
+    "BARBUNYA": {
+      "precision": 0.9407114624505929,
+      "recall": 0.8981132075471698,
+      "f1-score": 0.918918918918919,
+      "support": 265.0
+    },
+    "BOMBAY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 104.0
+    }
+  },
+  "top_confusions": [
+    [
+      "DERMASON",
+      "SIRA",
+      47
+    ],
+    [
+      "SIRA",
+      "DERMASON",
+      43
+    ],
+    [
+      "BARBUNYA",
+      "CALI",
+      16
+    ],
+    [
+      "DERMASON",
+      "SEKER",
+      13
+    ],
+    [
+      "SEKER",
+      "SIRA",
+      11
+    ]
+  ],
+  "test_errors": 208
+}

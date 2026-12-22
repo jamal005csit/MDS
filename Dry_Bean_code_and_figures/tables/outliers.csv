@@ -1,0 +1,17 @@
+,outliers_overall,outliers_within_class
+Area,551,122
+Perimeter,500,155
+MajorAxisLength,379,144
+MinorAxisLength,569,107
+AspectRation,473,221
+Eccentricity,843,280
+ConvexArea,550,119
+EquivDiameter,526,107
+Extent,275,50
+Solidity,778,628
+roundness,91,390
+Compactness,109,213
+ShapeFactor1,533,134
+ShapeFactor2,0,248
+ShapeFactor3,195,219
+ShapeFactor4,767,642
